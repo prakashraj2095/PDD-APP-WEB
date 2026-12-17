@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "303204668406",
+    "project_id": "focus-study-a659b",
+    "storage_bucket": "focus-study-a659b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:303204668406:android:db990494276ae1c90aedd7",
+        "android_client_info": {
+          "package_name": "com.example.pddapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "303204668406-7i5fdiaakm96dilsgs1575ral9s46tvv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFRBhrLHNYerUtmuxl0u0JeaJaEeBtDEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "303204668406-7i5fdiaakm96dilsgs1575ral9s46tvv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
