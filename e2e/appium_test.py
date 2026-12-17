@@ -73,7 +73,13 @@ def test_splash_to_auth_and_validation_flow(driver):
     login_tab.click()
 
     submit_btn = wait.until(
-        EC.presence_of_element_located((AppiumBy.ID, "auth_submit_button"))
+        EC.presence_of_element_located(
+            (
+                AppiumBy.ANDROID_UIAUTOMATOR,
+                'new UiScrollable(new UiSelector().scrollable(true))'
+                '.scrollIntoView(new UiSelector().resourceId("auth_submit_button"))',
+            )
+        )
     )
     submit_btn.click()
 
@@ -81,7 +87,8 @@ def test_splash_to_auth_and_validation_flow(driver):
         EC.presence_of_element_located(
             (
                 AppiumBy.ANDROID_UIAUTOMATOR,
-                'new UiSelector().text("Please enter email and password")',
+                'new UiScrollable(new UiSelector().scrollable(true))'
+                '.scrollIntoView(new UiSelector().text("Please enter email and password"))',
             )
         )
     )
