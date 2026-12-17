@@ -92,11 +92,4 @@ jobs:
           emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
           script: |
             ./gradlew assembleDebug connectedDebugAndroidTest
-            nohup appium --address 127.0.0.1 --port 4723 > appium.log 2>&1 &
-            for i in $(seq 1 30); do
-              if curl -sf http://127.0.0.1:4723/status > /dev/null; then
-                break
-              fi
-              sleep 1
-            done
-            APK_PATH="$(pwd)/app/build/outputs/apk/debug/app-debug.apk" pytest e2e/appium_test.py -v
+            bash e2e/run_appium_tests.sh
